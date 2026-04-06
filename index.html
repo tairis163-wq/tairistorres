@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Personal</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0a001f, #1a0033, #000814);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+        .header {
+            background: #0f002b;
+            padding: 30px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .title h1 {
+            margin: 0;
+            font-size: 45px;
+            color: #ff2bd6;
+            text-shadow: 0 0 15px #ff2bd6;
+        }
+
+        .title p {
+            margin: 5px 0 0;
+            font-size: 20px;
+            color: #caa6ff;
+        }
+
+        /* FOTO CIRCULAR */
+        .profile img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 0 20px #00eaff;
+        }
+
+        /* MENU SUPERIOR */
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px;
+            background: #12003a;
+            flex-wrap: wrap;
+        }
+
+        .menu a {
+            padding: 12px 25px;
+            background: #ff00b7;
+            border-radius: 10px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            box-shadow: 0 0 15px #ff00b7;
+            transition: .3s;
+        }
+
+        .menu a:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px white;
+        }
+
+        /* CONTENIDO */
+        .main {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            padding: 50px;
+            flex-wrap: wrap;
+            flex: 1; /* Empuja el footer hacia abajo */
+        }
+
+        .photo img {
+            width: 320px;
+            border-radius: 15px;
+            box-shadow: 0 0 25px #00eaff;
+        }
+
+        .content {
+            max-width: 500px;
+            text-align: center;
+        }
+
+        .content h2 {
+            font-size: 38px;
+            color: #d6b3ff;
+            margin-bottom: 25px;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 18px;
+            border-radius: 12px;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+            transition: .3s;
+            text-align: center;
+        }
+
+        .indice { background: #ff00b7; box-shadow: 0 0 15px #ff00b7; }
+        .familia { background: #ff4df0; box-shadow: 0 0 15px #ff4df0; }
+        .evidencias { background: #00eaff; box-shadow: 0 0 15px #00eaff; }
+        .portafolio { background: #7a00ff; box-shadow: 0 0 15px #7a00ff; }
+        .contacto { background: #ff2b6e; box-shadow: 0 0 15px #ff2b6e; }
+        .chat { background: #00ffff; box-shadow: 0 0 15px #00ffff; }
+        .responsabilidad { background: #ff66cc; box-shadow: 0 0 15px #ff66cc; grid-column: span 2; }
+        .filosofia { background: #ff66cc; box-shadow: 0 0 15px #ff66cc; grid-column: span 2; }
+
+        .btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 35px white;
+        }
+
+        /* SECCIÓN BIOGRAFÍA */
+        .biografia {
+            padding: 80px 20px;
+            text-align: center;
+            background: #09001f;
+        }
+
+        .biografia h2 {
+            font-size: 40px;
+            color: #ff2bd6;
+            text-shadow: 0 0 15px #ff2bd6;
+            margin-bottom: 30px;
+            min-height: 50px;
+        }
+
+        .biografia p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.7;
+            color: #d6c8ff;
+            margin-bottom: 20px;
+        }
+
+        /* MOSTRAR MÁS */
+        .mostrar {
+            color: #00eaff;
+            cursor: pointer;
+            font-weight: bold;
+            margin-left: 8px;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #0f002b;
+            color: #caa6ff;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="title">
+        <h1>Tairis T. Torres</h1>
+        <p>Estudiante del IPSJDA</p>
+    </div>
+    <div class="profile">
+        <img src="foto.jpeg" alt="Foto de perfil">
+    </div>
+</div>
+
+<div class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="https://ipsjdasantiago.wixsite.com/ipsjdasantiago/quienes-somos">Universidad</a>
+    <a href="mí.html">Biografía</a>
+    <a href="#">Sitios</a>
+    <a href="filosofía.html">Filosofía</a>
+</div>
+
+<div class="main">
+    <div class="photo">
+        <img src="uno.jpeg" alt="Foto principal">
+    </div>
+    <div class="content">
+        <h2>¿Quién soy?</h2>
+        <div class="buttons">
+            <a class="btn indice" href="indice.html">Índice</a>
+            <a class="btn evidencias" href="#">Evidencias</a>
+            <a class="btn familia" href="familia.html">Mi Familia</a>
+            <a class="btn portafolio" href="portafolio.html">Portafolio</a>
+            <a class="btn contacto" href="contacto.html">Contacto</a>
+            <a class="btn chat" href="chat.html">Chat</a>
+            <a class="btn filosofia" href="filosofía.html">Mi Filosofía</a>
+            <a class="btn responsabilidad" href="responsabilidad.html">Mi Responsabilidad</a>
+        </div>
+    </div>
+</div>
+
+<section class="biografia">
+    <h2 id="tituloBiografia"></h2>
+    <p>
+        Tairis Taibet Grossett Torres, estudiante del Instituto Superior 
+        Juan Demóstenes Arosemena, nace un 24 de septiembre de 2007 a las 2:14 de la tarde en el Hospital Manuel Amador Guerrero,
+        provincia de Colón, Distrito de Colón, hija del medio de Taikiria Torres y primera y única hija de Ernesto Grossett.
+    </p>
+    <p>
+        Durante mi formación busco siempre mejorar, trabajar con esfuerzo y cumplir mis metas.
+        Este portafolio representa parte de mi trabajo, mis evidencias y algunos aspectos importantes
+        de mi vida y mi aprendizaje.
+    </p>
+    <p>
+        Cursó sus estudios en la escuela Juan Antonio Henríquez, donde vivió muchas cosas inolvidables.
+        Realizó sus estudios de primer ciclo en el Centro Educativo Básico General Simón Manuel Urbina
+        y luego deja su provincia natal para realizar su bachiller en la provincia de Veraguas en la
+        Escuela Normal Juan Demóstenes Arosemena. <a class="mostrar" href="mí.html">Mostrar más...</a>
+    </p>
+</section>
+
+<footer>
+    © 2026 Tairis T. Torres — Todos los derechos reservados.
+</footer>
+
+<script>
+    /* EFECTO ESCRIBIENDO BIOGRAFÍA */
+    const palabra = "Biografía";
+    const titulo = document.getElementById("tituloBiografia");
+
+    let i = 0;
+    let escribiendo = true;
+
+    function animar() {
+        if (escribiendo) {
+            titulo.textContent = palabra.substring(0, i + 1);
+            i++;
+            if (i === palabra.length) {
+                escribiendo = false;
+                setTimeout(animar, 2000); // Pausa cuando termina de escribir
+                return;
+            }
+        } else {
+            titulo.textContent = palabra.substring(0, i - 1);
+            i--;
+            if (i === 0) {
+                escribiendo = true;
+            }
+        }
+        setTimeout(animar, escribiendo ? 150 : 100);
+    }
+
+    animar();
+</script>
+
+</body>
+</html>

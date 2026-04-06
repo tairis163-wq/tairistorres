@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contacto</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0a001f,#1a0033,#000814);
+color:white;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px 20px;
+}
+
+/* BOTÓN REGRESAR */
+
+.back{
+position:fixed;
+top:20px;
+right:20px;
+padding:12px 22px;
+background:#00eaff;
+color:white;
+text-decoration:none;
+font-weight:bold;
+border-radius:10px;
+box-shadow:0 0 15px #00eaff;
+transition:0.3s;
+}
+
+.back:hover{
+transform:scale(1.1);
+box-shadow:0 0 30px white;
+}
+
+/* CONTENEDOR */
+
+.container{
+max-width:900px;
+width:100%;
+text-align:center;
+animation:aparecer 1s ease;
+}
+
+/* ANIMACIÓN */
+
+@keyframes aparecer{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* TITULO */
+
+h1{
+font-size:50px;
+color:#ff2bd6;
+text-shadow:0 0 15px #ff2bd6;
+margin-bottom:40px;
+}
+
+/* TARJETAS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+/* CARD */
+
+.card{
+padding:25px;
+border-radius:15px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(5px);
+box-shadow:0 0 20px rgba(255,255,255,0.1);
+transition:0.3s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.03);
+box-shadow:0 0 25px #00eaff;
+}
+
+/* ICONO */
+
+.icon{
+font-size:40px;
+margin-bottom:15px;
+}
+
+/* TITULO CARD */
+
+.card h3{
+margin:10px 0;
+color:#00eaff;
+}
+
+/* TEXTO */
+
+.card p{
+color:#d6c8ff;
+font-size:16px;
+word-break:break-word;
+}
+
+/* LINKS */
+
+.card a{
+color:#d6c8ff;
+text-decoration:none;
+}
+
+.card a:hover{
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BOTÓN REGRESAR -->
+
+<a class="back" href="index.html">🏠 Regresar</a>
+
+<div class="container">
+
+<h1>Contáctame</h1>
+
+<div class="cards">
+
+<!-- TELÉFONO -->
+
+<div class="card">
+<div class="icon">📞</div>
+<h3>Teléfono</h3>
+<p>
+<a href="tel:+50766017801">6601-7801 (Tairis)</a>
+</p>
+<p>6868-9673 (mamá)</p>
+</div>
+
+<!-- CORREO -->
+
+<div class="card">
+<div class="icon">📧</div>
+<h3>Correo</h3>
+<p>
+<a href="mailto:grossetttairis@gmail.com">
+grossetttairis@gmail.com
+</a>
+</p>
+</div>
+
+<!-- INSTAGRAM -->
+
+<div class="card">
+<div class="icon">📸</div>
+<h3>Instagram</h3>
+<p>@t4iriss__t0rress</p>
+</div>
+
+<!-- FACEBOOK -->
+
+<div class="card">
+<div class="icon">📘</div>
+<h3>Facebook</h3>
+<p>Tairis Grossett</p>
+</div>
+
+<!-- TIKTOK -->
+
+<div class="card">
+<div class="icon">🎵</div>
+<h3>TikTok</h3>
+<p>@itsss.taiii</p>
+</div>
+
+<!-- CV -->
+
+<div class="card">
+<div class="icon">📄</div>
+<h3>Currículum (CV)</h3>
+<p>
+<a href="cv.pdf" target="_blank">Ver mi CV</a>
+</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sobre mí</title>
+
+<link href="https://fonts.cdnfonts.com/css/starfish" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0a001f,#1a0033,#000814);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:40px 20px;
+overflow-x:hidden;
+}
+
+/* DESTELLO */
+
+.flash{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:white;
+opacity:1;
+animation:destello 0.7s forwards;
+z-index:5;
+pointer-events:none;
+}
+
+@keyframes destello{
+0%{opacity:1;}
+100%{opacity:0;}
+}
+
+/* CONTENEDOR */
+
+.container{
+max-width:800px;
+width:100%;
+text-align:center;
+opacity:0;
+transform:scale(0.5);
+animation:rebote 1s forwards;
+animation-delay:0.7s;
+}
+
+/* ANIMACIÓN REBOTE */
+
+@keyframes rebote{
+
+0%{
+opacity:0;
+transform:scale(0.3);
+}
+
+60%{
+opacity:1;
+transform:scale(1.1);
+}
+
+80%{
+transform:scale(0.95);
+}
+
+100%{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+/* TITULO */
+
+h1{
+font-size:50px;
+color:#ff2bd6;
+text-shadow:0 0 15px #ff2bd6;
+margin-bottom:30px;
+}
+
+/* TEXTO */
+
+p{
+font-size:20px;
+color:#d6c8ff;
+margin-bottom:25px;
+line-height:1.7;
+text-align:justify;
+}
+
+/* SUBTÍTULO */
+
+h3{
+font-family:'Starfish', cursive;
+font-size:28px;
+color:#00eaff;
+text-shadow:0 0 10px #00eaff;
+margin-top:30px;
+margin-bottom:20px;
+}
+
+/* FOTO PEQUEÑA */
+
+.foto-biografia {
+max-width: 150px; /* Tamaño reducido */
+width: 100%;
+aspect-ratio: 1 / 1; /* Mantiene la forma cuadrada para el círculo */
+border-radius: 50%;
+border: 3px solid #00eaff;
+box-shadow: 0 0 15px #00eaff;
+margin-top: 20px;
+margin-bottom: 15px;
+object-fit: cover;
+}
+
+/* BOTÓN */
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#00eaff;
+border-radius:12px;
+color:white;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 0 15px #00eaff;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 30px white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="flash"></div>
+
+<div class="container">
+
+<h1>Sobre mí</h1>
+
+<p>Tairis Taibet Grossett Torres es una joven estudiante panameña, nacida el 24 de septiembre de 2007 a las 2:14 de la tarde en el Hospital Manuel Amador Guerrero, ubicado en la provincia de Colón, distrito de Colón. Es hija de Taikiria Torres y de Ernesto Grossett, siendo la hija del medio por parte materna y la primera y única hija por parte de su padre.</p>
+
+<p>Desde temprana edad, Tairis mostró dedicación y compromiso con su formación académica. Inició sus estudios en la escuela Juan Antonio Henríquez, donde vivió experiencias significativas que marcaron su infancia y contribuyeron a su crecimiento personal. Posteriormente, continuó su educación en el Centro Educativo Básico General Simón Manuel Urbina, donde cursó el primer ciclo de su formación académica.</p>
+
+<p>Impulsada por sus metas y el deseo de superarse, tomó la importante decisión de dejar su provincia natal para trasladarse a la provincia de Veraguas, donde actualmente realiza su bachillerato en la Escuela Normal Juan Demóstenes Arosemena, institución reconocida por la formación de futuros docentes. Este paso representa un gran esfuerzo y demuestra su determinación por construir un mejor futuro.</p>
+
+<h3>Fin de su biografía</h3>
+
+<p>La historia de vida de Tairis tiene como fin reflejar el valor del esfuerzo, la perseverancia y la búsqueda constante de superación personal. Su trayectoria inspira a otros jóvenes a luchar por sus sueños, aun cuando implique salir de su zona de confort. Su meta principal es formarse como una profesional comprometida con la educación, capaz de influir positivamente en la vida de otros, dejando una huella significativa en la sociedad y contribuyendo al desarrollo de su país.</p>
+
+<img src="mí.jpeg" alt="Foto de Tairis Grossett" class="foto-biografia">
+
+<br>
+
+<a class="btn" href="./index.html">🏠 Regresar</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mi filosofía como docente</title>
+
+<link href="https://fonts.cdnfonts.com/css/starfish" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0a001f,#1a0033,#000814);
+color:white;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:40px 20px;
+}
+
+/* MENU HAMBURGUESA */
+
+.menu-btn{
+position:fixed;
+top:20px;
+left:20px;
+font-size:28px;
+cursor:pointer;
+z-index:100;
+}
+
+/* MENU LATERAL */
+
+.menu{
+position:fixed;
+top:0;
+left:-260px;
+width:260px;
+height:100%;
+background:#12003a;
+padding-top:80px;
+transition:0.4s;
+box-shadow:0 0 20px black;
+}
+
+.menu a{
+display:block;
+padding:15px 25px;
+color:white;
+text-decoration:none;
+border-bottom:1px solid #ffffff22;
+font-weight:bold;
+}
+
+.menu a:hover{
+background:#ff00b7;
+}
+
+/* TITULO */
+
+h1{
+font-family:'Starfish', cursive;
+font-size:55px;
+color:#ff2bd6;
+text-shadow:0 0 20px #ff2bd6;
+margin-bottom:10px;
+text-align:center;
+}
+
+/* TEXTO ANIMADO */
+
+#typing{
+font-size:28px;
+color:#00eaff;
+text-shadow:0 0 10px #00eaff;
+height:40px;
+margin-bottom:40px;
+}
+
+/* CONTENIDO */
+
+.contenido{
+max-width:800px;
+font-size:20px;
+line-height:1.7;
+text-align:justify;
+color:#d6c8ff;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BOTON HAMBURGUESA -->
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<!-- MENU -->
+
+<div class="menu" id="menu">
+
+<a href="indice.html">Indice</a>
+<a href="index.html">Inicio</a>
+<a href="mí.html">Biografía</a>
+<a href="familia.html">Mi familia</a>
+<a href="portafolio.html">Portafolio</a>
+<a href="responsabilidad.html">Responsabilidades</a>
+<a href="chat.html">Chat</a>
+<a href="contacto.html">Contacto</a>
+
+</div>
+
+<h1>Mi filosofía como docente</h1>
+
+<div id="typing"></div>
+
+<div class="contenido">
+
+<p>
+Mi filosofía como docente se basa en la convicción de que la educación es un proceso transformador que va más allá de la simple transmisión de conocimientos. Considero que enseñar implica formar seres humanos integrales, capaces de pensar críticamente, tomar decisiones responsables y desenvolverse con valores en la sociedad. El docente no es solo una figura que imparte información, sino un guía, mediador y facilitador del aprendizaje, que acompaña a sus estudiantes en la construcción de su propio conocimiento, respetando sus ritmos, intereses y estilos de aprendizaje.
+</p>
+
+<p>
+Desde esta perspectiva, creo firmemente en la importancia de crear un ambiente educativo inclusivo, participativo y respetuoso, donde cada estudiante se sienta valorado y motivado a expresar sus ideas. La educación debe fomentar el diálogo, la colaboración y la reflexión, promoviendo no solo el desarrollo académico, sino también el crecimiento emocional y social. Asimismo, considero fundamental inculcar valores como el respeto, la responsabilidad, la empatía y la solidaridad, ya que estos son pilares esenciales para la convivencia y el desarrollo de una sociedad justa.
+</p>
+
+<p>
+Mi filosofía docente también reconoce la necesidad de una formación continua, entendiendo que el educador debe actualizarse constantemente para responder a los cambios y desafíos del mundo actual. De igual manera, creo en la evaluación como un proceso formativo que permite mejorar tanto la enseñanza como el aprendizaje, más allá de medir resultados. En definitiva, ser docente es asumir un compromiso ético y social, con la misión de inspirar, orientar y dejar una huella positiva en la vida de cada estudiante, contribuyendo a su desarrollo como personas y ciudadanos comprometidos con su entorno.
+</p>
+
+</div>
+
+<script>
+
+/* MENU HAMBURGUESA */
+
+function toggleMenu(){
+
+const menu = document.getElementById("menu");
+
+if(menu.style.left === "0px"){
+menu.style.left = "-260px";
+}else{
+menu.style.left = "0px";
+}
+
+}
+
+/* TEXTO QUE SE ESCRIBE Y BORRA */
+
+const palabra = "Filosofía docente";
+const texto = document.getElementById("typing");
+
+let i = 0;
+let escribiendo = true;
+
+function animar(){
+
+if(escribiendo){
+
+texto.textContent = palabra.substring(0,i+1);
+i++;
+
+if(i === palabra.length){
+escribiendo = false;
+setTimeout(animar,1000);
+return;
+}
+
+}else{
+
+texto.textContent = palabra.substring(0,i-1);
+i--;
+
+if(i === 0){
+escribiendo = true;
+}
+
+}
+
+setTimeout(animar,120);
+
+}
+
+animar();
+
+</script>
+
+</body>
+</html>

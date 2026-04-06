@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mi familia</title>
+
+<link href="https://fonts.cdnfonts.com/css/starfish" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0a001f,#1a0033,#000814);
+color:white;
+min-height:100vh;
+}
+
+/* ANIMACIÓN PAPEL */
+
+.wrapper{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:60px 20px;
+animation:paperBounce 1.2s ease;
+}
+
+@keyframes paperBounce{
+
+0%{
+transform:scale(0.3) rotate(-10deg);
+opacity:0;
+}
+
+60%{
+transform:scale(1.1) rotate(3deg);
+}
+
+100%{
+transform:scale(1) rotate(0);
+opacity:1;
+}
+
+}
+
+/* CONTENIDO */
+
+.container{
+max-width:1000px;
+width:100%;
+}
+
+/* TITULO */
+
+h1{
+font-family:'Starfish', cursive;
+font-size:55px;
+color:#ff2bd6;
+text-align:center;
+text-shadow:0 0 20px #ff2bd6;
+margin-bottom:50px;
+}
+
+/* MENU HAMBURGUESA */
+
+.menu-btn{
+position:fixed;
+top:20px;
+left:20px;
+font-size:28px;
+cursor:pointer;
+z-index:100;
+}
+
+.menu{
+position:fixed;
+top:0;
+left:-260px;
+width:260px;
+height:100%;
+background:#12003a;
+padding-top:80px;
+transition:0.4s;
+box-shadow:0 0 20px black;
+}
+
+.menu a{
+display:block;
+padding:15px 25px;
+color:white;
+text-decoration:none;
+border-bottom:1px solid #ffffff22;
+}
+
+.menu a:hover{
+background:#ff00b7;
+}
+
+/* TARJETAS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 20px rgba(255,255,255,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px #00eaff;
+}
+
+/* IMAGEN */
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* SUBTITULO */
+
+.card h2{
+color:#00eaff;
+margin-bottom:10px;
+}
+
+/* TEXTO */
+
+.card p{
+color:#d6c8ff;
+font-size:16px;
+line-height:1.6;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:60px;
+text-align:center;
+padding:20px;
+font-size:14px;
+color:#bbb;
+border-top:1px solid #ffffff22;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENÚ HAMBURGUESA -->
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<div class="menu" id="menu">
+
+<a href="indice.html">Indice</a>
+<a href="index.html">Inicio</a>
+<a href="mí.html">Biografía</a>
+<a href="portafolio.html">Portafolio</a>
+<a href="responsabilidad.html">Responsabilidades</a>
+<a href="chat.html">Chat</a>
+<a href="filosofía.html">Mi filosofía</a>
+<a href="contacto.html">Contacto</a>
+
+</div>
+
+<div class="wrapper">
+
+<div class="container">
+
+<h1>Mi familia</h1>
+
+<div class="cards">
+
+<!-- PERSONA 1 -->
+
+<div class="card">
+
+<h2>Taireh Torres</h2>
+
+<img src="take.jpeg">
+
+<p>
+Take, querida Taireh Torres, nació un 20 de julio de 1982 Realizó sus estudios en la escuela Juan Antonio Enrique, y su primer ciclo lo realizó en el colegio Abel Bravo
+Sus estudios universitarios lo realizó en la universidad de Colón y actualmente ejerce la carrera de docente en la materia de matemáticas y física química</p>
+
+</div>
+
+<!-- PERSONA 2 -->
+
+<div class="card">
+
+<h2>Taireh Goodrich</h2>
+
+<img src="tai.jpeg">
+
+<p>
+Taireh Goodrich Ella nació un 27 de abril de 2014, en el hospital Manuel Amador Guerrero cursos sus inicios en la escuela. Juan Antonio Henríquez realizó parte de sus estudios en la escuela San Vicente de Paul, y su primer ciclo lo está realizando en la escuela San Vicente de Paul, cursando el primer año.</p>
+
+</div>
+
+<!-- PERSONA 3 -->
+
+<div class="card">
+
+<h2>Jhamal</h2>
+
+<img src="Woody.jpeg">
+
+<p>
+No, el Woody, Jhamal nació el 28 de julio de 1985
+Estudió en Escuela, Porfirio Meléndez y su estudio del primer ciclo realizó en el colegio Abel bravo
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Tairis T. Torres — Todos los derechos reservados.
+
+</footer>
+
+</div>
+
+</div>
+
+<script>
+
+function toggleMenu(){
+
+const menu = document.getElementById("menu");
+
+if(menu.style.left === "0px"){
+menu.style.left = "-260px";
+}else{
+menu.style.left = "0px";
+}
+
+}
+
+</script>
+
+</body>
+</html>

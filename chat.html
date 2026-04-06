@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sala de contacto</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0a001f,#1a0033,#000814);
+color:white;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+/* FONDO PARTÍCULAS */
+
+body::before{
+content:"";
+position:absolute;
+width:200%;
+height:200%;
+background:radial-gradient(circle,#ffffff33 1px,transparent 1px);
+background-size:40px 40px;
+animation:move 40s linear infinite;
+opacity:0.2;
+}
+
+@keyframes move{
+from{transform:translate(0,0);}
+to{transform:translate(-200px,-200px);}
+}
+
+/* CONTENEDOR */
+
+.container{
+position:relative;
+text-align:center;
+max-width:700px;
+width:100%;
+padding:40px;
+background:rgba(255,255,255,0.05);
+border-radius:20px;
+backdrop-filter:blur(8px);
+box-shadow:0 0 30px rgba(0,0,0,0.5);
+animation:entrada 1s ease;
+}
+
+/* ANIMACIÓN */
+
+@keyframes entrada{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* TITULO */
+
+h1{
+font-size:50px;
+color:#ff2bd6;
+text-shadow:0 0 15px #ff2bd6;
+margin-bottom:35px;
+}
+
+/* BOTONES */
+
+.buttons{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+/* ESTILO BOTÓN */
+
+.btn{
+padding:18px;
+border-radius:12px;
+font-size:18px;
+font-weight:bold;
+text-decoration:none;
+color:white;
+transition:0.3s;
+box-shadow:0 0 15px rgba(255,255,255,0.2);
+}
+
+/* COLORES NEÓN */
+
+.inicio{
+background:#ff00b7;
+box-shadow:0 0 15px #ff00b7;
+}
+
+.contacto{
+background:#00eaff;
+box-shadow:0 0 15px #00eaff;
+}
+
+.familia{
+background:#ff4df0;
+box-shadow:0 0 15px #ff4df0;
+}
+
+.portafolio{
+background:#7a00ff;
+box-shadow:0 0 15px #7a00ff;
+}
+
+/* HOVER */
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 35px white;
+}
+
+/* TEXTO */
+
+p{
+color:#d6c8ff;
+font-size:18px;
+margin-bottom:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Sala de contacto</h1>
+
+<p>Selecciona la sección a la que deseas ir dentro del sitio.</p>
+
+<div class="buttons">
+
+<a class="btn inicio" href="index.html">🏠 Inicio</a>
+
+<a class="btn contacto" href="contacto.html">📞 Contacto</a>
+
+<a class="btn familia" href="familia.html">👨‍👩‍👧 Mi familia</a>
+
+<a class="btn portafolio" href="portafolio.html">📂 Portafolio</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
